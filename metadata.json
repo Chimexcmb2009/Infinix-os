@@ -1,0 +1,6 @@
+{
+  "name": "XOS Studio",
+  "description": "Technical Android 16 customization investigation and interactive setup guide for Infinix X6895 (Hot 70) based on TECNO HQ and XOS 16 research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

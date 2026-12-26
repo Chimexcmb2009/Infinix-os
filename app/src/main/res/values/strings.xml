@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">XOS Studio</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_methods">Methods</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_hidden">Hidden</string>
+    <string name="nav_guide">Guide</string>
+    <string name="cd_hero_banner">XOS 16 Glow Space spatial glass illustration</string>
+    <string name="cd_device_render">Infinix X6895 Hot 70 hardware render showing side fingerprint button and dynamic pill</string>
+    <string name="cd_setup_banner">Minimalist dark mode customization tiles and charging ring moodboard</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_open_link">Open official link</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_expand">Expand details</string>
+    <string name="cd_collapse">Collapse details</string>
+    <string name="cd_reset_progress">Reset checklist progress</string>
+    <string name="copied_snackbar">Copied to clipboard</string>
+</resources>
